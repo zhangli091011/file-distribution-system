@@ -1,0 +1,14 @@
+{
+  "clients": [
+    {
+      "name": "客户端1",
+      "id": "client-uuid-1",
+      "token": "client-token-1"
+    },
+    {
+      "name": "客户端2",
+      "id": "client-uuid-2",
+      "token": "client-token-2"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# GUI 依赖
+PyQt5==5.15.10
+
+# WebSocket 客户端
+websockets==12.0
+
+# HTTP 请求
+aiohttp==3.9.1
+aiofiles==23.2.1
+
+# 配置管理
+python-dotenv==1.0.0
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# 异步支持
+qasync==0.27.1
+
+# 打包工具（开发用）
+pyinstaller==6.11.1
+

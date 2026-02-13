@@ -1,0 +1,12 @@
+# GUI 依赖
+PyQt5==5.15.10
+
+# HTTP 客户端
+requests==2.31.0
+
+# 配置管理
+python-dotenv==1.0.0
+
+# 打包工具（用于生成客户端安装包）
+pyinstaller==6.11.1
+

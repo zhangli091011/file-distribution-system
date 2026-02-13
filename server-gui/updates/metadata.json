@@ -1,0 +1,15 @@
+{
+  "updates": [
+    {
+      "version": "1.1.0",
+      "filename": "client_update_1.1.0.zip",
+      "sha256": "6b06c345fb2d4bfb3ee40434eabf3c104a558bf522b70de6e7ce1cad2e80a8e5",
+      "size": 62140007,
+      "changelog": "",
+      "force_update": true,
+      "created_at": "2026-01-10T08:47:20.401586",
+      "download_url": "/api/updates/client_update_1.1.0.zip"
+    }
+  ],
+  "current_version": "1.1.0"
+}
